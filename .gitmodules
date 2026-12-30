@@ -1,0 +1,7 @@
+[submodule "framework"]
+	path = framework
+	url = https://github.com/StalePixels/next-fpga-framework.git
+[submodule "third_party/t80"]
+	path = third_party/t80
+	url = https://github.com/StalePixels/galaga-z80-for-SpecNext.git
+	branch = specnext
